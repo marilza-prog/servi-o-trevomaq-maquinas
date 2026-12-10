@@ -1,0 +1,24 @@
+TREVOMAQ - SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: página Sobre
+- politica-de-privacidade.html: política de privacidade
+- termos-de-uso.html: termos de uso
+- styles.css: estilos personalizados
+- assets/: imagens enviadas
+
+Como publicar:
+1. Envie todos os arquivos e a pasta assets para a raiz da hospedagem.
+2. Mantenha a estrutura de pastas e os nomes dos arquivos.
+3. A página inicial é index.html.
+4. O site usa Bootstrap 5.3.3, Bootstrap Icons e fontes do Google por CDN; requer conexão à internet para carregar esses recursos.
+
+Antes de anunciar no Google Ads:
+- Revise os textos legais com orientação jurídica.
+- Confirme os dados cadastrais, endereço, telefone e e-mail.
+- Se instalar Google Analytics, Google Ads, pixels, formulário ou cookies não essenciais, atualize a Política de Privacidade e implemente aviso/gestão de consentimento conforme aplicável.
+- Configure domínio próprio, HTTPS e teste todos os links e formulários (não há formulário de envio neste modelo).
+- As fotos de máquinas foram fornecidas pelo cliente; confirme que possui autorização de uso.
+
+O site não afirma estoque, marcas, preços, garantias ou serviços não informados pela empresa.
